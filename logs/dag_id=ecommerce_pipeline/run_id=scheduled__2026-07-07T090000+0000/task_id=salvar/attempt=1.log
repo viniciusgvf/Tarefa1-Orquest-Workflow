@@ -1,0 +1,19 @@
+[2026-07-08T11:29:40.152+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-07-08T11:29:40.175+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ecommerce_pipeline.salvar scheduled__2026-07-07T09:00:00+00:00 [queued]>
+[2026-07-08T11:29:40.187+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ecommerce_pipeline.salvar scheduled__2026-07-07T09:00:00+00:00 [queued]>
+[2026-07-08T11:29:40.188+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 1
+[2026-07-08T11:29:40.210+0000] {taskinstance.py:2879} INFO - Executing <Task(_PythonDecoratedOperator): salvar> on 2026-07-07 09:00:00+00:00
+[2026-07-08T11:29:40.218+0000] {standard_task_runner.py:72} INFO - Started process 210 to run task
+[2026-07-08T11:29:40.222+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'ecommerce_pipeline', 'salvar', 'scheduled__2026-07-07T09:00:00+00:00', '--job-id', '16', '--raw', '--subdir', 'DAGS_FOLDER/ecommerce_pipeline.py', '--cfg-path', '/tmp/tmp8tul4sj7']
+[2026-07-08T11:29:40.227+0000] {standard_task_runner.py:105} INFO - Job 16: Subtask salvar
+[2026-07-08T11:29:40.323+0000] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_pipeline.salvar scheduled__2026-07-07T09:00:00+00:00 [running]> on host 283c3fadb4b6
+[2026-07-08T11:29:40.551+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='ecommerce_pipeline' AIRFLOW_CTX_TASK_ID='salvar' AIRFLOW_CTX_EXECUTION_DATE='2026-07-07T09:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-07-07T09:00:00+00:00'
+[2026-07-08T11:29:40.554+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-07-08T11:29:40.560+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-07-08T11:29:40.561+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2026-07-08T11:29:40.575+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-07-08T11:29:40.591+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-07-08T11:29:40.591+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=ecommerce_pipeline, task_id=salvar, run_id=scheduled__2026-07-07T09:00:00+00:00, execution_date=20260707T090000, start_date=20260708T112940, end_date=20260708T112940
+[2026-07-08T11:29:40.640+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-07-08T11:29:40.667+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-07-08T11:29:40.671+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

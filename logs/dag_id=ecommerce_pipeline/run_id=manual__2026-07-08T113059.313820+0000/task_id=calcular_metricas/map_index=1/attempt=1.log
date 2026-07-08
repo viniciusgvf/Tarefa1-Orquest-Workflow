@@ -1,0 +1,17 @@
+[2026-07-08T11:31:18.854+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-07-08T11:31:18.887+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ecommerce_pipeline.calcular_metricas manual__2026-07-08T11:30:59.313820+00:00 map_index=1 [queued]>
+[2026-07-08T11:31:18.901+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ecommerce_pipeline.calcular_metricas manual__2026-07-08T11:30:59.313820+00:00 map_index=1 [queued]>
+[2026-07-08T11:31:18.902+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 1
+[2026-07-08T11:31:18.930+0000] {taskinstance.py:2879} INFO - Executing <Mapped(_PythonDecoratedOperator): calcular_metricas> on 2026-07-08 11:30:59.313820+00:00
+[2026-07-08T11:31:18.938+0000] {standard_task_runner.py:72} INFO - Started process 250 to run task
+[2026-07-08T11:31:18.948+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'ecommerce_pipeline', 'calcular_metricas', 'manual__2026-07-08T11:30:59.313820+00:00', '--job-id', '22', '--raw', '--subdir', 'DAGS_FOLDER/ecommerce_pipeline.py', '--cfg-path', '/tmp/tmpdit3bwu1', '--map-index', '1']
+[2026-07-08T11:31:18.951+0000] {standard_task_runner.py:105} INFO - Job 22: Subtask calcular_metricas
+[2026-07-08T11:31:19.046+0000] {task_command.py:467} INFO - Running <TaskInstance: ecommerce_pipeline.calcular_metricas manual__2026-07-08T11:30:59.313820+00:00 map_index=1 [running]> on host 283c3fadb4b6
+[2026-07-08T11:31:19.238+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='ecommerce_pipeline' AIRFLOW_CTX_TASK_ID='calcular_metricas' AIRFLOW_CTX_EXECUTION_DATE='2026-07-08T11:30:59.313820+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-07-08T11:30:59.313820+00:00'
+[2026-07-08T11:31:19.241+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-07-08T11:31:19.244+0000] {python.py:240} INFO - Done. Returned value was: {'category': 'jewelery', 'avg_price': 220.995, 'min_price': 9.99, 'max_price': 695, 'total_products': 4}
+[2026-07-08T11:31:19.283+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-07-08T11:31:19.284+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=ecommerce_pipeline, task_id=calcular_metricas, run_id=manual__2026-07-08T11:30:59.313820+00:00, map_index=1, execution_date=20260708T113059, start_date=20260708T113118, end_date=20260708T113119
+[2026-07-08T11:31:19.320+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-07-08T11:31:19.360+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-07-08T11:31:19.363+0000] {local_task_job_runner.py:240} INFO - ::endgroup::
